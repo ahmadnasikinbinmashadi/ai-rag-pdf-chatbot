@@ -1,0 +1,30 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.pytest_cache/
+.coverage
+
+# --- Environment Variables (Sangat Penting!) ---
+.env
+.env.local
+.env.secret
+
+# --- Docker ---
+.docker-compose.override.yml
+# Abaikan data database jika disimpan dalam folder lokal
+postgres_data/
+mysql_data/
+
+# --- IDE & OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Log & Temp ---
+*.log
+tmp/
+
+

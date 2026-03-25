@@ -1,0 +1,9 @@
+services:
+  web-app:
+    build: .
+    ports:
+      - "7860:7860" # Memetakan localhost:7860 ke container:7860
+    volumes:
+      - .:/app
+    env_file:
+      - .env
