@@ -8,8 +8,8 @@ This project is a **Retrieval-Augmented Generation (RAG) chatbot** built with [L
 1. **Clone the repository**
 
 ```bash
-git clone https://gitlab.aqi.co.id/rifaldi/learn-ai-rag-pdf-chatbot
-cd learn-ai-rag-pdf-chatbot
+git clone https://github.com/ahmadnasikinbinmashadi/ai-rag-pdf-chatbot.git
+cd ai-rag-pdf-chatbot
 ```
 
 2. **Set Up Environment Variables**
